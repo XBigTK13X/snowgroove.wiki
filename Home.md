@@ -37,3 +37,5 @@ https://developer.android.com/guide/components/services.html#Foreground
 https://superuser.com/questions/323119/how-can-i-normalize-audio-using-ffmpeg
 
 https://stackoverflow.com/questions/12639596/convert-replaygain-values-to-volume-adjustments
+
+https://hydrogenaud.io/index.php?topic=97356.0
