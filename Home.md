@@ -39,3 +39,6 @@ https://superuser.com/questions/323119/how-can-i-normalize-audio-using-ffmpeg
 https://stackoverflow.com/questions/12639596/convert-replaygain-values-to-volume-adjustments
 
 https://hydrogenaud.io/index.php?topic=97356.0
+
+## Media Sessions
+https://developer.android.com/guide/topics/media-apps/working-with-a-media-session
